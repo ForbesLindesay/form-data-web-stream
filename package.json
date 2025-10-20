@@ -1,6 +1,6 @@
 {
   "name": "form-data-web-stream",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "description": "A multi-part streaming FormData implementation that uses Web Streams",
   "type": "module",
   "files": [
@@ -14,7 +14,7 @@
   "scripts": {
     "build": "tsc"
   },
-  "repository": "git@github.com:ForbesLindesay/funtypes-schemas.git",
+  "repository": "git@github.com:ForbesLindesay/form-data-web-stream.git",
   "author": "Forbes Lindesay <forbes@lindesay.co.uk>",
   "license": "MIT",
   "devDependencies": {
